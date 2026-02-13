@@ -1,10 +1,16 @@
+from pathlib import Path
+import streamlit as st
+
 import json
 import requests
 import streamlit as st
 
+img_path = Path(__file__).parent / "assets" / "snoopy.png"
+st.image(str(img_path), width=350)
+
 st.set_page_config(page_title="Agent UI", layout="wide")
 
-st.title("🧠 Agent UI (calls your FastAPI agent + tools)")
+st.title("Snoopy Agentic Artificial Intelligence")
 
 with st.sidebar:
     st.header("Settings")
